@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: av-mobile-accessories
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FREE_SHIPPING_THRESHOLD
+        value: "499"
+      - key: SHIPPING_FEE
+        value: "49"
+      - key: ADMIN_EMAIL
+        value: admin@gmail.com
+      - key: ADMIN_PASSWORD
+        sync: false

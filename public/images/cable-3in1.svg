@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="whiteCord" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="bluePlug" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="#F8FAFC" fill-opacity="0.55"/>
+  <ellipse cx="200" cy="340" rx="115" ry="13" fill="#0F172A" fill-opacity="0.08"/>
+  <g filter="url(#drop)">
+    <!-- Outer coil -->
+    <circle cx="200" cy="205" r="106" stroke="#CBD5E1" stroke-width="19"/>
+    <circle cx="200" cy="205" r="106" stroke="url(#whiteCord)" stroke-width="14"/>
+    <circle cx="200" cy="205" r="106" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="6 10" stroke-linecap="round"/>
+    <!-- Inner coil -->
+    <circle cx="200" cy="205" r="78" stroke="#CBD5E1" stroke-width="16"/>
+    <circle cx="200" cy="205" r="78" stroke="#F8FAFC" stroke-width="12"/>
+    <!-- Strap -->
+    <rect x="176" y="274" width="48" height="50" rx="12" fill="url(#bluePlug)"/>
+    <!-- Top plugs -->
+    <g transform="translate(154 76) rotate(-14)">
+      <rect x="0" y="0" width="20" height="24" rx="4" fill="#94A3B8"/>
+      <rect x="-5" y="22" width="30" height="40" rx="7" fill="url(#bluePlug)"/>
+    </g>
+    <g transform="translate(226 70) rotate(14)">
+      <rect x="0" y="0" width="20" height="24" rx="4" fill="#94A3B8"/>
+      <rect x="-5" y="22" width="30" height="40" rx="7" fill="url(#bluePlug)"/>
+    </g>
+    <!-- Center tag -->
+    <rect x="162" y="185" width="76" height="32" rx="16" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+    <text x="200" y="206" text-anchor="middle" fill="#1D4ED8" font-family="Inter, sans-serif" font-size="13" font-weight="800">60W</text>
+  </g>
+</svg>

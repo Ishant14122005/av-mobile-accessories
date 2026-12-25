@@ -1,0 +1,15 @@
+# Installed packages
+node_modules/
+
+# Environment secrets
+.env
+
+# Local SQLite database files
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

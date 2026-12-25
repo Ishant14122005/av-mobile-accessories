@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#EFF6FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="whiteBody" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="glassCase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#BFDBFE" stop-opacity="0.52"/>
+    </linearGradient>
+    <filter id="shadowLg" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1E3A8A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadowMd" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Soft studio aura -->
+  <ellipse cx="400" cy="305" rx="355" ry="255" fill="url(#bgGlow)"/>
+  <circle cx="400" cy="305" r="215" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="400" cy="305" r="155" stroke="#60A5FA" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- Subtle floating podium discs -->
+  <ellipse cx="400" cy="515" rx="260" ry="28" fill="#1E40AF" fill-opacity="0.08"/>
+
+  <!-- 1. MagSafe Phone Case (center-left back) -->
+  <g transform="translate(175 110) rotate(-10)" filter="url(#shadowLg)">
+    <rect x="0" y="0" width="185" height="365" rx="34" fill="url(#glassCase)" stroke="#60A5FA" stroke-width="3"/>
+    <rect x="10" y="10" width="165" height="345" rx="27" fill="url(#whiteBody)" fill-opacity="0.55" stroke="#FFFFFF" stroke-width="1.5"/>
+    <!-- Camera island -->
+    <rect x="22" y="22" width="74" height="78" rx="20" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+    <circle cx="42" cy="43" r="13" fill="#0F172A"/><circle cx="42" cy="43" r="6" fill="#1E3A8A"/>
+    <circle cx="42" cy="77" r="13" fill="#0F172A"/><circle cx="42" cy="77" r="6" fill="#1E3A8A"/>
+    <circle cx="76" cy="60" r="13" fill="#0F172A"/><circle cx="76" cy="60" r="6" fill="#1E3A8A"/>
+    <!-- MagSafe Ring -->
+    <circle cx="92.5" cy="195" r="52" stroke="url(#blueGrad)" stroke-width="10" stroke-linecap="round"/>
+    <rect x="87" y="262" width="11" height="34" rx="5.5" fill="url(#blueGrad)"/>
+    <!-- Gloss stripe -->
+    <path d="M18 140 L165 75 L165 115 L18 180 Z" fill="#FFFFFF" fill-opacity="0.32"/>
+  </g>
+
+  <!-- 2. Power Bank 20000mAh (right back) -->
+  <g transform="translate(465 135) rotate(8)" filter="url(#shadowLg)">
+    <rect x="0" y="0" width="175" height="325" rx="26" fill="url(#navyGrad)"/>
+    <rect x="0" y="0" width="175" height="325" rx="26" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="14" y="18" width="147" height="58" rx="12" fill="#020617" stroke="#1E3A8A" stroke-width="1.5"/>
+    <!-- LED Display -->
+    <text x="87" y="55" text-anchor="middle" fill="#60A5FA" font-family="Inter, sans-serif" font-size="26" font-weight="800" letter-spacing="1">98%</text>
+    <!-- Vertical accent strip -->
+    <rect x="150" y="96" width="10" height="190" rx="5" fill="url(#blueGrad)"/>
+    <!-- Subtle texture dots -->
+    <circle cx="48" cy="245" r="3" fill="#3B82F6" fill-opacity="0.5"/>
+    <circle cx="66" cy="245" r="3" fill="#3B82F6" fill-opacity="0.5"/>
+    <circle cx="84" cy="245" r="3" fill="#3B82F6" fill-opacity="0.5"/>
+    <circle cx="102" cy="245" r="3" fill="#3B82F6" fill-opacity="0.5"/>
+    <rect x="34" y="272" width="60" height="6" rx="3" fill="#475569"/>
+  </g>
+
+  <!-- 3. Braided USB-C Cable (sweeping curve bottom) -->
+  <g filter="url(#shadowMd)">
+    <path d="M135 430 C 135 535, 665 535, 650 420 C 640 350, 560 365, 520 435 C 470 515, 290 520, 265 440" stroke="url(#blueGrad)" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M135 430 C 135 535, 665 535, 650 420 C 640 350, 560 365, 520 435 C 470 515, 290 520, 265 440" stroke="#BFDBFE" stroke-width="3" stroke-dasharray="6 10" stroke-linecap="round" fill="none"/>
+    <!-- Connector tip -->
+    <rect x="118" y="388" width="34" height="44" rx="8" fill="#1E293B"/>
+    <rect x="125" y="366" width="20" height="24" rx="4" fill="#CBD5E1"/>
+  </g>
+
+  <!-- 4. 65W GaN Fast Charger (center front-left) -->
+  <g transform="translate(300 285)" filter="url(#shadowLg)">
+    <rect x="0" y="0" width="138" height="162" rx="26" fill="url(#whiteBody)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Side bevel -->
+    <rect x="112" y="14" width="18" height="134" rx="9" fill="#CBD5E1" fill-opacity="0.45"/>
+    <!-- Front face -->
+    <rect x="18" y="20" width="88" height="122" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <!-- USB-C 1 -->
+    <rect x="44" y="42" width="36" height="11" rx="5.5" fill="#0F172A"/>
+    <rect x="48" y="45" width="28" height="5" rx="2.5" fill="#3B82F6"/>
+    <!-- USB-C 2 -->
+    <rect x="44" y="68" width="36" height="11" rx="5.5" fill="#0F172A"/>
+    <rect x="48" y="71" width="28" height="5" rx="2.5" fill="#3B82F6"/>
+    <!-- USB-A -->
+    <rect x="38" y="96" width="48" height="16" rx="4" fill="#0F172A"/>
+    <rect x="42" y="100" width="40" height="5" rx="1.5" fill="#2563EB"/>
+    <!-- Wattage pill -->
+    <rect x="40" y="122" width="44" height="13" rx="6.5" fill="#DBEAFE"/>
+    <text x="62" y="131.5" text-anchor="middle" fill="#1D4ED8" font-family="Inter, sans-serif" font-size="8.5" font-weight="800">65W</text>
+  </g>
+
+  <!-- 5. ANC Wireless Earbuds Open Case (right front) -->
+  <g transform="translate(465 320)" filter="url(#shadowLg)">
+    <!-- Open Lid -->
+    <path d="M12 68 C12 24, 146 24, 146 68 L146 76 L12 76 Z" fill="url(#whiteBody)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Inner cavity -->
+    <ellipse cx="79" cy="76" rx="63" ry="18" fill="#1E293B"/>
+    <!-- Lower case body -->
+    <path d="M8 76 L150 76 L150 116 C150 158, 8 158, 8 116 Z" fill="url(#whiteBody)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Blue LED dot -->
+    <circle cx="79" cy="112" r="4.5" fill="#3B82F6"/>
+    <circle cx="79" cy="112" r="9" fill="#3B82F6" fill-opacity="0.2"/>
+    <!-- Left Earbud -->
+    <g transform="translate(36 28)">
+      <ellipse cx="16" cy="24" rx="14" ry="11" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="14" y="30" width="9" height="32" rx="4.5" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <ellipse cx="8" cy="24" rx="5" ry="6" fill="#3B82F6"/>
+    </g>
+    <!-- Right Earbud -->
+    <g transform="translate(90 28)">
+      <ellipse cx="16" cy="24" rx="14" ry="11" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="9" y="30" width="9" height="32" rx="4.5" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <ellipse cx="24" cy="24" rx="5" ry="6" fill="#3B82F6"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin.html
+Disallow: /orders.html
+
+Sitemap: https://avmobileaccessories.onrender.com/sitemap.xml

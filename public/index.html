@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AV Mobile Accessories — Smart Protection &amp; Fast Power</title>
+  <meta
+    name="description"
+    content="Shop premium mobile covers, GaN fast chargers, braided USB-C cables, ANC wireless earbuds, and travel power banks at AV Mobile Accessories."
+  />
+  <meta
+    name="keywords"
+    content="AV Mobile Accessories, mobile covers, fast chargers, GaN charger, USB-C cables, wireless earbuds, power banks, Cash on Delivery"
+  />
+  <link rel="canonical" href="https://avmobileaccessories.onrender.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AV Mobile Accessories" />
+  <meta property="og:title" content="AV Mobile Accessories — Smart Protection &amp; Fast Power" />
+  <meta property="og:description" content="Shop mobile covers, GaN fast chargers, braided USB-C cables, wireless earbuds, and power banks with Cash on Delivery." />
+  <meta property="og:url" content="https://avmobileaccessories.onrender.com/" />
+  <meta property="og:image" content="https://avmobileaccessories.onrender.com/images/hero-banner.svg" />
+
+  <!-- Apply saved theme immediately to prevent white flash in dark mode -->
+  <script>
+    (function () {
+      const saved = localStorage.getItem('av_theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS Play CDN (beginner-friendly, zero build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0F172A',
+              950: '#0B1120',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Animations & Helper Styles -->
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+
+<body class="bg-white text-slate-900 dark:bg-navy-950 dark:text-slate-100 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- ===================== TOP ANNOUNCEMENT BAR ===================== -->
+  <div class="bg-blue-600 dark:bg-blue-700 text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+    <span>Free delivery on orders above ₹499</span>
+    <span class="mx-2 opacity-60">•</span>
+    <span>Use code</span>
+    <button
+      type="button"
+      onclick="copyCouponCode('AV10')"
+      class="ml-1 px-2 py-0.5 rounded-md bg-white/15 hover:bg-white/25 font-bold tracking-wide transition"
+    >
+      AV10
+    </button>
+    <span class="ml-1">for 10% off your first order</span>
+  </div>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <header class="sticky top-0 z-40 navbar-glass bg-white/85 dark:bg-navy-950/85 border-b border-slate-200/80 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 sm:h-[72px] flex items-center justify-between gap-4">
+
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-2.5 shrink-0 group">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-blue-700 text-white flex items-center justify-center font-extrabold text-sm shadow-md shadow-blue-600/25 group-hover:scale-105 transition">
+            AV
+          </div>
+          <div class="leading-tight">
+            <span class="block text-sm sm:text-base font-extrabold tracking-tight text-slate-900 dark:text-white">
+              AV Mobile
+            </span>
+            <span class="block text-[10px] font-semibold uppercase tracking-[0.14em] text-blue-600 dark:text-blue-400">
+              Accessories
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300" aria-label="Primary">
+          <a href="#home" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a>
+          <a href="#categories" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Categories</a>
+          <a href="#products" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Products</a>
+          <a href="#deals" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Deals</a>
+          <a href="#blogs" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Tech Guides</a>
+        </nav>
+
+        <!-- Desktop Search -->
+        <div class="hidden md:flex flex-1 max-w-xs lg:max-w-sm relative">
+          <svg
+            class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+            fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <input
+            type="search"
+            data-search-input
+            placeholder="Search chargers, covers, earbuds..."
+            aria-label="Search accessories"
+            class="w-full pl-10 pr-4 py-2 rounded-full text-sm bg-slate-100 dark:bg-slate-900 border border-transparent focus:border-blue-500 focus:bg-white dark:focus:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 transition"
+          />
+        </div>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-1.5 sm:gap-2">
+          <!-- Light / Dark Mode Toggle -->
+          <button
+            type="button"
+            data-theme-toggle
+            aria-label="Toggle light and dark mode"
+            class="w-10 h-10 rounded-full flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700 transition"
+          >
+            <!-- Moon Icon (shown in light mode) -->
+            <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+            </svg>
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+            </svg>
+          </button>
+
+          <!-- Cart Button -->
+          <button
+            type="button"
+            data-cart-open
+            aria-label="Open shopping cart"
+            class="relative w-10 h-10 rounded-full flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700 transition"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z" />
+            </svg>
+            <span
+              data-cart-count
+              class="hidden absolute -top-0.5 -right-0.5 min-w-[20px] h-5 px-1 rounded-full bg-blue-600 text-white text-[11px] font-bold flex items-center justify-center shadow-sm"
+            >0</span>
+          </button>
+
+          <!-- Login / User Account Area (filled dynamically by app.js) -->
+          <div id="nav-auth-area">
+            <button
+              type="button"
+              onclick="openAuthModal('login')"
+              class="hidden sm:inline-flex items-center gap-1.5 ml-1 px-4 py-2 rounded-full bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm shadow-blue-600/20 transition"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+              </svg>
+              Login
+            </button>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            class="lg:hidden w-10 h-10 rounded-full flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+          >
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-5 pt-2 border-t border-slate-100 dark:border-slate-800">
+        <!-- Mobile Search -->
+        <div class="relative mb-3 md:hidden">
+          <svg
+            class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+            fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <input
+            type="search"
+            data-search-input
+            placeholder="Search accessories..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl text-sm bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:border-blue-500 focus:outline-none text-slate-800 dark:text-slate-100"
+          />
+        </div>
+        <nav class="flex flex-col space-y-1 text-sm font-medium text-slate-700 dark:text-slate-200">
+          <a href="#home" class="px-3 py-2.5 rounded-xl hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a>
+          <a href="#categories" class="px-3 py-2.5 rounded-xl hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Categories</a>
+          <a href="#products" class="px-3 py-2.5 rounded-xl hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Products</a>
+          <a href="#deals" class="px-3 py-2.5 rounded-xl hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Deals</a>
+          <a href="#blogs" class="px-3 py-2.5 rounded-xl hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Tech Guides</a>
+          <a href="orders.html" class="px-3 py-2.5 rounded-xl hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600 dark:hover:text-blue-400 transition">My Orders</a>
+          <div id="mobile-auth-area">
+            <button
+              type="button"
+              onclick="openAuthModal('login')"
+              class="sm:hidden mt-2 w-full px-4 py-2.5 rounded-xl bg-blue-600 text-white font-semibold text-center"
+            >
+              Login / Register
+            </button>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO SECTION ===================== -->
+    <section
+      id="home"
+      class="relative overflow-hidden hero-grid bg-gradient-to-b from-blue-50/70 via-white to-white dark:from-slate-900 dark:via-navy-950 dark:to-navy-950"
+    >
+      <!-- Ambient soft blue glow orbs -->
+      <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-blue-400/15 dark:bg-blue-500/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute top-20 -right-24 w-96 h-96 rounded-full bg-sky-400/15 dark:bg-blue-600/10 blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+          <!-- Left Column: Copy & Actions -->
+          <div class="lg:col-span-6 text-center lg:text-left">
+            <div class="animate-fade-up inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/80 dark:bg-blue-500/15 border border-blue-200 dark:border-blue-500/30 text-blue-700 dark:text-blue-300 text-xs font-semibold mb-6">
+              <span class="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400 animate-pulse"></span>
+              Trusted Everyday Tech Essentials
+            </div>
+
+            <h1 class="animate-fade-up-delay-1 text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.08]">
+              Smart Protection.<br />
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-sky-500 dark:from-blue-400 dark:to-sky-400">
+                Faster Power.
+              </span>
+            </h1>
+
+            <p class="animate-fade-up-delay-2 mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+              Upgrade your daily setup with durable mobile covers, compact GaN fast chargers, braided USB-C cables, ANC wireless earbuds, and flight-safe power banks.
+            </p>
+
+            <div class="animate-fade-up-delay-3 mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+              <a
+                href="#products"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white font-semibold shadow-lg shadow-blue-600/25 transition"
+              >
+                Shop Accessories
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+              <a
+                href="#categories"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 font-semibold transition"
+              >
+                Explore Categories
+              </a>
+            </div>
+
+            <!-- Trust Stats -->
+            <div class="animate-fade-up-delay-3 mt-10 pt-8 border-t border-slate-200/80 dark:border-slate-800 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+              <div>
+                <p class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">10K+</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Happy Buyers</p>
+              </div>
+              <div>
+                <p class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">4.8/5</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Avg. Rating</p>
+              </div>
+              <div>
+                <p class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">1 Year</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Warranty</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Visual Showcase -->
+          <div class="lg:col-span-6 relative flex items-center justify-center">
+            <div class="relative w-full max-w-lg lg:max-w-none">
+              <div class="animate-float rounded-3xl p-2 bg-white/60 dark:bg-slate-900/50 border border-blue-100 dark:border-slate-800 shadow-2xl shadow-blue-900/10">
+                <img
+                  src="images/hero-banner.svg"
+                  alt="AV Mobile Accessories showcase including case, 65W GaN charger, braided cable, wireless earbuds and power bank"
+                  class="w-full h-auto rounded-2xl"
+                />
+              </div>
+
+              <!-- Floating Feature Chip 1 -->
+              <div class="animate-float-delayed hidden sm:flex items-center gap-2.5 absolute -left-4 bottom-10 px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-xl">
+                <span class="w-9 h-9 rounded-xl bg-blue-100 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                  </svg>
+                </span>
+                <div class="leading-tight">
+                  <p class="text-xs font-bold text-slate-900 dark:text-white">65W GaN Ready</p>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400">Charge 3 devices fast</p>
+                </div>
+              </div>
+
+              <!-- Floating Feature Chip 2 -->
+              <div class="animate-float hidden sm:flex items-center gap-2.5 absolute -right-3 top-8 px-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-xl">
+                <span class="w-9 h-9 rounded-xl bg-emerald-100 dark:bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                  </svg>
+                </span>
+                <div class="leading-tight">
+                  <p class="text-xs font-bold text-slate-900 dark:text-white">COD Available</p>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400">Pay at your doorstep</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRUST / BENEFITS STRIP ===================== -->
+    <section class="border-y border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-500/15 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-slate-900 dark:text-white">Free Shipping</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">On orders ₹499+</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-500/15 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-slate-900 dark:text-white">Cash on Delivery</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Safe doorstep payment</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-500/15 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-slate-900 dark:text-white">1-Year Warranty</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Easy replacement cover</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-500/15 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-slate-900 dark:text-white">7-Day Returns</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Hassle-free exchanges</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCT CATEGORIES ===================== -->
+    <section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 reveal">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.14em] text-blue-600 dark:text-blue-400">
+            Browse by Need
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5 tracking-tight">
+            Shop by Category
+          </h2>
+        </div>
+        <p class="text-sm text-slate-600 dark:text-slate-400 max-w-md">
+          Tap any category below to filter our curated lineup of everyday mobile accessories.
+        </p>
+      </div>
+
+      <!-- Filled dynamically by app.js -->
+      <div id="categories-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5"></div>
+    </section>
+
+    <!-- ===================== PRODUCT CARDS SECTION ===================== -->
+    <section id="products" class="bg-slate-50/70 dark:bg-slate-900/40 border-y border-slate-200/70 dark:border-slate-800/80 py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.14em] text-blue-600 dark:text-blue-400">
+              Best Picks
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5 tracking-tight">
+              Featured Accessories
+            </h2>
+            <p id="products-count" class="text-sm text-slate-500 dark:text-slate-400 mt-1"></p>
+          </div>
+
+          <!-- Sort Dropdown -->
+          <div class="flex items-center gap-2.5">
+            <label for="sort-select" class="text-xs font-semibold text-slate-500 dark:text-slate-400 whitespace-nowrap">
+              Sort by
+            </label>
+            <select
+              id="sort-select"
+              class="px-3.5 py-2 rounded-xl text-sm font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 focus:outline-none focus:border-blue-500"
+            >
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills (filled by app.js) -->
+        <div id="category-filters" class="flex items-center gap-2.5 overflow-x-auto pb-3 mb-7 thin-scroll"></div>
+
+        <!-- Product Cards Grid (filled by app.js) -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PROMO / DISCOUNT BANNER ===================== -->
+    <section id="deals" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 reveal">
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-700 via-blue-600 to-sky-500 p-8 sm:p-12 text-white shadow-xl shadow-blue-900/15">
+        <div class="pointer-events-none absolute -right-20 -top-20 w-72 h-72 rounded-full bg-white/15 blur-2xl"></div>
+        <div class="pointer-events-none absolute -left-16 -bottom-24 w-72 h-72 rounded-full bg-sky-300/20 blur-2xl"></div>
+
+        <div class="relative flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-xl">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-xs font-bold uppercase tracking-wider mb-4">
+              Limited-Time Offer
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+              Get 10% Off Your First Upgrade
+            </h2>
+            <p class="mt-3 text-blue-100 text-sm sm:text-base leading-relaxed">
+              Combine a 65W GaN charger, braided cable, or wireless earbuds and apply code <strong>AV10</strong> inside your cart (orders ₹499+).
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+            <div class="px-5 py-3.5 rounded-2xl bg-white/15 backdrop-blur border border-white/25 text-center">
+              <span class="block text-[10px] uppercase tracking-[0.18em] text-blue-100">Coupon Code</span>
+              <span class="block text-xl font-extrabold tracking-widest mt-0.5">AV10</span>
+            </div>
+            <button
+              type="button"
+              onclick="copyCouponCode('AV10')"
+              class="px-6 py-4 rounded-2xl bg-white text-blue-700 hover:bg-blue-50 font-bold text-sm shadow-lg transition active:scale-95"
+            >
+              Copy Code
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TECHNICAL BLOGS PREVIEW ===================== -->
+    <section id="blogs" class="bg-slate-50/70 dark:bg-slate-900/40 border-t border-slate-200/70 dark:border-slate-800/80 py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.14em] text-blue-600 dark:text-blue-400">
+              Learn Before You Buy
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5 tracking-tight">
+              Technical Guides &amp; Blogs
+            </h2>
+          </div>
+          <a href="/blog" class="inline-flex items-center gap-1.5 text-sm font-bold text-blue-600 dark:text-blue-400 hover:underline shrink-0">
+            View All Articles →
+          </a>
+        </div>
+
+        <!-- 3 Technical Blog Cards (filled by app.js) -->
+        <div id="blogs-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-white dark:bg-navy-950 border-t border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+        <!-- Brand Info -->
+        <div class="sm:col-span-2 lg:col-span-1">
+          <a href="#home" class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-blue-700 text-white flex items-center justify-center font-extrabold text-sm">
+              AV
+            </div>
+            <div class="leading-tight">
+              <span class="block text-base font-extrabold text-slate-900 dark:text-white">AV Mobile</span>
+              <span class="block text-[10px] font-semibold uppercase tracking-[0.14em] text-blue-600 dark:text-blue-400">Accessories</span>
+            </div>
+          </a>
+          <p class="mt-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Clean, reliable mobile accessories built for fast charging, daily protection, and long-lasting performance.
+          </p>
+          <!-- Social Links -->
+          <div class="mt-5 flex items-center gap-2.5">
+            <a href="#home" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-slate-100 dark:bg-slate-900 hover:bg-blue-600 hover:text-white text-slate-600 dark:text-slate-400 flex items-center justify-center transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 2A3.75 3.75 0 004 7.75v8.5A3.75 3.75 0 007.75 20h8.5A3.75 3.75 0 0020 16.25v-8.5A3.75 3.75 0 0016.25 4h-8.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6zm5.25-.75a1 1 0 110 2 1 1 0 010-2z"/></svg>
+            </a>
+            <a href="#home" aria-label="YouTube" class="w-9 h-9 rounded-lg bg-slate-100 dark:bg-slate-900 hover:bg-blue-600 hover:text-white text-slate-600 dark:text-slate-400 flex items-center justify-center transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M21.8 8s-.2-1.4-.8-2c-.8-.8-1.6-.8-2-.9C16.2 5 12 5 12 5s-4.2 0-7 .1c-.4.1-1.2.1-2 .9-.6.6-.8 2-.8 2S2 9.6 2 11.2v1.5c0 1.6.2 3.2.2 3.2s.2 1.4.8 2c.8.8 1.8.8 2.2.9 1.6.1 6.8.2 6.8.2s4.2 0 7-.1c.4-.1 1.2-.1 2-.9.6-.6.8-2 .8-2s.2-1.6.2-3.2v-1.5C22 9.6 21.8 8 21.8 8zM10 15V9l5.2 3L10 15z"/></svg>
+            </a>
+            <a href="#home" aria-label="Email" class="w-9 h-9 rounded-lg bg-slate-100 dark:bg-slate-900 hover:bg-blue-600 hover:text-white text-slate-600 dark:text-slate-400 flex items-center justify-center transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Shop Categories -->
+        <div>
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-4">Categories</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+            <li><button type="button" onclick="selectCategory('mobile-covers', true)" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Mobile Covers</button></li>
+            <li><button type="button" onclick="selectCategory('chargers', true)" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Chargers</button></li>
+            <li><button type="button" onclick="selectCategory('cables', true)" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Cables</button></li>
+            <li><button type="button" onclick="selectCategory('earbuds', true)" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Earbuds</button></li>
+            <li><button type="button" onclick="selectCategory('power-banks', true)" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Power Banks</button></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+            <li><a href="#home" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a></li>
+            <li><a href="#products" class="hover:text-blue-600 dark:hover:text-blue-400 transition">All Products</a></li>
+            <li><a href="#deals" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Offers &amp; Coupons</a></li>
+            <li><a href="/blog" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Technical Blogs</a></li>
+            <li><a href="orders.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">My Orders</a></li>
+            <li><button type="button" data-login-preview class="hover:text-blue-600 dark:hover:text-blue-400 transition">Customer Login</button></li>
+            <li><a href="admin.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Admin Dashboard</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-4">Get Deal Alerts</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-3">
+            Be the first to know about new launches and discount codes.
+          </p>
+          <form id="newsletter-form" class="flex gap-2">
+            <input
+              id="newsletter-email"
+              type="email"
+              required
+              placeholder="Your email"
+              class="flex-1 min-w-0 px-3.5 py-2.5 rounded-xl text-sm bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:border-blue-500 focus:outline-none text-slate-800 dark:text-slate-100"
+            />
+            <button
+              type="submit"
+              class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition shrink-0"
+            >
+              Join
+            </button>
+          </form>
+          <p class="mt-3 text-xs text-slate-500 dark:text-slate-500">
+            Support: support@avmobile.shop • Mon–Sat, 9 AM–7 PM
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
+        <p>© <span id="current-year">2026</span> AV Mobile Accessories. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 font-semibold text-slate-700 dark:text-slate-300">COD Ready</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-900 font-semibold text-slate-700 dark:text-slate-300">1-Year Warranty</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== SLIDE-OVER CART DRAWER ===================== -->
+  <div
+    id="cart-backdrop"
+    data-cart-close
+    class="drawer-backdrop hidden fixed inset-0 z-50 bg-slate-950/50 opacity-0 backdrop-blur-[2px]"
+  ></div>
+
+  <aside
+    id="cart-drawer"
+    aria-label="Shopping cart"
+    class="drawer-panel fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white dark:bg-slate-900 border-l border-slate-200 dark:border-slate-800 shadow-2xl translate-x-full flex flex-col"
+  >
+    <!-- Drawer Header -->
+    <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">Your Cart</h2>
+        <span
+          data-cart-count
+          class="hidden px-2 py-0.5 rounded-full bg-blue-100 dark:bg-blue-500/20 text-blue-700 dark:text-blue-300 text-xs font-bold"
+        >0</span>
+      </div>
+      <button
+        type="button"
+        data-cart-close
+        aria-label="Close cart"
+        class="w-9 h-9 rounded-full flex items-center justify-center text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress Bar -->
+    <div class="px-5 py-3 bg-blue-50/70 dark:bg-slate-800/70 border-b border-slate-100 dark:border-slate-800">
+      <p id="free-shipping-text" class="text-xs text-slate-600 dark:text-slate-300 mb-2"></p>
+      <div class="h-1.5 w-full rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+        <div id="free-shipping-bar" class="h-full rounded-full bg-blue-600 transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items List -->
+    <div id="cart-items" class="flex-1 overflow-y-auto px-5 thin-scroll"></div>
+
+    <!-- Cart Summary Footer -->
+    <div id="cart-summary" class="p-5 border-t border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900 space-y-4">
+      <form id="coupon-form">
+        <div class="flex gap-2">
+          <input
+            id="coupon-input"
+            type="text"
+            placeholder="Promo code (e.g. AV10)"
+            class="flex-1 px-3.5 py-2 rounded-xl text-sm uppercase bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:border-blue-500 focus:outline-none text-slate-800 dark:text-slate-100"
+          />
+          <button
+            type="submit"
+            class="px-4 py-2 rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 text-white text-xs font-bold transition"
+          >
+            Apply
+          </button>
+        </div>
+        <p id="coupon-feedback" class="mt-1.5 text-xs text-slate-500 dark:text-slate-400"></p>
+      </form>
+
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-slate-600 dark:text-slate-400">
+          <span>Subtotal</span>
+          <span id="cart-subtotal" class="font-medium text-slate-900 dark:text-white">₹0</span>
+        </div>
+        <div id="cart-discount-row" class="hidden flex justify-between text-emerald-600 dark:text-emerald-400">
+          <span>Discount</span>
+          <span id="cart-discount" class="font-semibold">−₹0</span>
+        </div>
+        <div class="flex justify-between text-slate-600 dark:text-slate-400">
+          <span>Shipping</span>
+          <span id="cart-shipping" class="font-medium text-slate-900 dark:text-white">FREE</span>
+        </div>
+        <div class="pt-2 border-t border-slate-200 dark:border-slate-700 flex justify-between text-base font-extrabold text-slate-900 dark:text-white">
+          <span>Total</span>
+          <span id="cart-total">₹0</span>
+        </div>
+      </div>
+
+      <button
+        id="cart-checkout-btn"
+        type="button"
+        disabled
+        class="w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold text-sm shadow-lg shadow-blue-600/20 transition"
+      >
+        Proceed to COD Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================== REUSABLE MODAL (Quick View / Blog / Info) ===================== -->
+  <div
+    id="app-modal"
+    class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-[2px] items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl p-6 sm:p-8 thin-scroll">
+      <button
+        type="button"
+        onclick="closeModal()"
+        aria-label="Close dialog"
+        class="absolute top-4 right-4 w-9 h-9 rounded-full flex items-center justify-center text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div id="app-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ===================== TOAST NOTIFICATIONS ===================== -->
+  <div
+    id="toast-container"
+    class="pointer-events-none fixed bottom-5 right-5 z-[60] flex flex-col gap-2.5 max-w-xs w-full"
+    aria-live="polite"
+  ></div>
+
+  <!-- ===================== BACK TO TOP BUTTON ===================== -->
+  <button
+    id="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    class="opacity-0 pointer-events-none translate-y-3 fixed bottom-5 left-5 z-40 w-10 h-10 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-blue-600 dark:text-blue-400 shadow-lg flex items-center justify-center hover:bg-blue-600 hover:text-white transition-all"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+    </svg>
+  </button>
+
+  <!-- ===================== JAVASCRIPT MODULES ===================== -->
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
