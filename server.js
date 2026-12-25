@@ -100,7 +100,13 @@ app.get('*', (req, res) => {
 // Centralized error handler (must be registered last)
 app.use(errorHandler);
 
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(`AV Mobile Accessories server running at http://localhost:${PORT}`);
-  console.log(`SQLite database: ${dbPath}`);
-});
+// Only bind a port when run directly (`node server.js` / Render).
+// On Vercel serverless, we export `app` instead.
+if (require.main === module && !process.env.VERCEL) {
+  app.listen(PORT, '0.0.0.0', () => {
+    console.log(`AV Mobile Accessories server running at http://localhost:${PORT}`);
+    console.log(`SQLite database: ${dbPath}`);
+  });
+}
+
+module.exports = app;
