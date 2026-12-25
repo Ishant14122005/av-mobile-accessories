@@ -8,8 +8,12 @@ const fs = require('fs');
 const path = require('path');
 const { DatabaseSync } = require('node:sqlite');
 
-// Use DB_PATH from .env (helpful on Render Persistent Disk), else ./data/shop.db
-const dbPath = path.resolve(process.env.DB_PATH || path.join(__dirname, '..', 'data', 'shop.db'));
+// On Vercel serverless functions, only /tmp is writable.
+// Locally and on Render, use ./data/shop.db (or custom DB_PATH from .env).
+const defaultDbPath = process.env.VERCEL
+  ? path.join('/tmp', 'shop.db')
+  : path.join(__dirname, '..', 'data', 'shop.db');
+const dbPath = path.resolve(process.env.DB_PATH || defaultDbPath);
 
 // Ensure the parent folder exists before opening the SQLite file
 const dbDir = path.dirname(dbPath);
@@ -66,7 +70,11 @@ const db = {
 };
 
 // Enable safer concurrency and enforce foreign-key relationships
-db.pragma('journal_mode = WAL');
+try {
+  db.pragma('journal_mode = WAL');
+} catch {
+  // Ignore on serverless/read-limited filesystems
+}
 db.pragma('foreign_keys = ON');
 
 /**
